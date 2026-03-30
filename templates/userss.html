@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="post">
+        {% csrf_token %}
+        username: <input type="text" name="username" id=""><br>
+        First Name: <input type="text" name="fname" id=""><br>
+        Last Name: <input type="text" name="lname" id=""><br>
+        Email: <input type="email" name="email" id=""><br>
+        Phone No: <input type="number" name="phone_no" id=""><br>
+        <button type="submit">submit</button>
+    </form>
+    {{tests}}
+    
+    {% for test in tests %}
+        <h1>{{test.username}}</h1>
+        <p>{{test.email}}</p>
+    {% endfor %}
+
+    {{newblogs}}
+    
+    {% for blog in newblogs %}
+        <h1>{{blog.title}}</h1>
+        <p>{{blog.content}}</p>        
+    {% endfor %}
+    <hr>
+
+    {{singletest.username}}
+    {{singletest.description}}
+        
+</body>
+</html>

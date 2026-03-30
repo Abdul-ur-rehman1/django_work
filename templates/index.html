@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saran zaffar</title> <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    .navbar{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin: 0px 300px;
+    }
+    .navbar div a{
+        text-decoration: none;
+        border: 2px solid black;
+        border-radius: 40px;
+        padding: 15px 20px;
+        color: black;
+    }
+    .navbuttons :hover{
+        color: white;
+        background-color: black;
+    }
+    .navbarbutton{
+        border: 2px solid black;
+        border-radius: 40px;
+        background-color: black;
+        color: white;
+        padding: 17px 25px;
+    }
+    .navbarbutton:hover{
+        background-color: black;
+        color: rgb(83, 80, 80);
+    }
+    /* herosection */
+    .herosection{
+         display: flex;
+        align-items: center;
+        justify-content: space-around;
+        margin: 0px 300px;
+    }
+        .herocontent1{
+        width: 25%;
+        padding: 10px;
+        border: 2px solid black;
+        border-radius: 20px;
+        flex-shrink: 0;
+        margin-right: 30px;
+        margin-top: 30px;
+        margin-bottom: 80px;
+        
+
+        }
+
+    .herocontent img{
+        width: 100%;
+        border-radius: 20px;
+    }
+
+    .herobutton{
+        border: 2px solid black;
+        border-radius:30px ;
+        color: white;
+        background-color: black;
+        padding: 5px;
+    }
+    .herocontent2{
+        width: 65%;
+        padding: 10px;
+        border: 2px solid black;
+        border-radius: 20px;
+        flex-shrink: 0;
+        margin-right: 30px;
+        margin-top: 30px;
+        margin-bottom: 80px;
+        font-size: 30px;
+    }
+    /* services */
+    .SERVICES{
+        display: flex;
+        justify-content: space-around;
+        word-wrap: wrap;
+    }
+    /* experience c */
+    .experience{
+        border: 2px solid black ;
+        padding: 10px 50px;
+        border-radius: 30px;
+    }
+    .experience h1{
+        text-align: center;
+        font-size: 70px;
+    }
+     .experience p{
+        text-align: center;
+        font-size: 30px;
+    }     
+    
+    /* services */
+    .services{
+        border: 2px solid black ;
+        padding: 0px 80px;
+        border-radius: 30px;
+    }
+     .services h1{
+        text-align: center;
+        font-size: 40px;
+    }
+     .services p{
+        text-align: center;
+        font-size: 25px;
+    }   
+    
+    /* main service clients  */
+    .clients{
+        border: 2px solid black ;
+        padding:  24px 50px;
+        border-radius: 30px;
+    }
+     .clients h1{
+        text-align: center;
+        font-size: 60px;
+    }
+     .clients p{
+        text-align: center;
+        font-size: 30px;
+    }                                               
+
+/* team */
+ .team{
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        margin: 0px 300px;
+    }
+      .Azkar{
+        width: 90%;
+        border: 2px solid black ;
+        padding: 10px 50px;
+        border-radius: 30px;
+        margin-top: 20px;
+        text-align: start;
+        margin-right: 200px;
+    }
+      .Azkar h1{
+        text-align: start;
+        font-size: 40px;
+    }
+     .Azkar p{
+        text-align: start;
+        font-size: 30px;
+    }  
+     .Azkar span{
+        text-align: start;
+        font-size: 20px;
+    }  
+
+    .contact{
+        width: 30%;
+        border: 2px solid black;
+        padding-left:150px ;
+        padding-right:150px ;
+        border-radius: 30px;
+        margin-top: 20px;
+        margin-left: 50px;
+    }
+    .contact h1{
+        text-align: center;
+        font-size: 30px;
+        display: flex;
+    }
+    .contact img{
+         width: 100%;
+         border-radius: 50px;
+    }
+    .contact button{
+        border: 2px solid black;
+        border-radius:30px ;
+        color: white;
+        background-color: black;
+        padding: 8px 15px;
+        margin-bottom: 15px;
+    }
+</style>
+<body>
+    <nav class="navbar">
+        
+            <h1><i class="fa-solid fa-code"></i>SaranZafar</h1>
+        <div class="navbuttons">
+            <a href="" style="background-color: black; color: white;">Home</a>
+            <a href="">Services</a>
+            <a href="">Projects</a>
+            <a href="">Contact Us</a>
+        </div>
+        <button class="navbarbutton">Resume</button>
+    </nav>
+
+    <!-- herosection -->
+    <section class="Herosection">
+    <div class="herosection">
+        <div class="herocontent1">
+            <img src="{% static 'image.png' %}" alt="">
+            <h1>SaraZafar</h1>
+            <span class="herobutton"><i class="fa-solid fa-laptop-code"></i>Software Eng.</span>
+            <span class="herobutton"><i class="fa-regular fa-file-code"></i>Developer</span><br>
+            <button class="herobutton" style="margin-top: 15px;"><i class="fa-solid fa-map-pin"></i>Based in Kashmir,    PK</button>
+        </div>
+
+        <div class="herocontent2">
+            <p>As a full-stack software engineer, I specialize in building scalable and reliable digital applications. I focus on modern web and application development, clean architecture, and creating solutions that perform reliably in real-world production Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut id eius exercitationem facilis nemo alias adipisci ex laborum vel impedit?</p>
+        </div>
+     </div>
+     </section>
+     <!--services-->
+     <section class="SERVICES">
+        <div>
+            <div class="experience">
+                <h1>3+</h1>
+                <p>Years Experience</p>
+            </div>
+        </div>
+        <div>
+            <div class="services">
+                <h1>services</h1>
+                <p>Web Development..................Custom Coding</p>
+                <p>Mobile App Development.........React Native</p>
+                <p>Web Development................WordPress</p>
+            </div>
+        </div>
+         <div>
+        <div class="clients">
+            <h1>34+</h1>
+            <p>clients worldwide</p>
+        </div>
+     </div>
+     <!-- team -->
+     </section >
+
+     <section class="team">
+        <div>
+            <div class="Azkar">
+                <h1>Azkar</h1>
+                <span>CEO of netzingtecnologies</span>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Alias dolore eveniet repellendus distinctio mollitia hic ut <br>saepe, est in a, odit fugit rerum dolor quos nam non! At, ducimus repellat.</p>
+            </div>
+        </div>
+        <div>
+            <div class="contact">
+                <img src="{% static 'image copy.png' %}" alt="">
+                <h1>Have a project in <br>mind?</h1>
+                <button>saran.development@gmail.com</button>
+            </div>
+        </div>
+     </section>
+     <section>
+        <div>
+            
+        </div>
+     </section>
+     <a href="/">Home</a> |
+    <a href="/about/">About</a> |
+    <a href="/contact/">Contact</a>
+</body>
+</html>``
